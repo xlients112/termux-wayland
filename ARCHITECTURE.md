@@ -1,6 +1,6 @@
 # Termux-Wayland — Arsitektur Sistem (Rust + Zero-Copy AHardwareBuffer + Universal GPU)
 
-> **Atribusi & Lisensi (GPL-3.0):** Proyek ini merupakan perancangan ulang arsitektur (*clean-room Rust re-architecture*) yang terinspirasi dari [lfdevs/anland-termux](https://github.com) dan [SuperTurtleDev/anland](https://github.com), serta menggabungkan pipeline akselerasi GPU universal dari [xlients112/hyprland-termux](https://github.com).
+> **Inspirasi & Kredit:** Arsitektur proyek ini terinspirasi oleh konsep *consumer-allocated AHardwareBuffer* dari [SuperTurtleDev/anland](https://github.com/SuperTurtleDev/anland) dan [lfdevs/anland-termux](https://github.com/lfdevs/anland-termux), serta menggabungkan jalur akselerasi GPU universal dari [xlients112/hyprland-termux](https://github.com/xlients112/hyprland-termux).
 
 ## 1. Filosofi & Pembagian 4 Komponen Utama
 
@@ -80,7 +80,7 @@ Komunikasi antara APK (`Consumer`) dan `tw-daemon` (`Producer`) memakai **UNIX D
 
 # Termux-Wayland — System Architecture (English)
 
-> **Attribution & License (GPL-3.0):** This project is a clean-room Rust re-architecture inspired by [lfdevs/anland-termux](https://github.com) and [SuperTurtleDev/anland](https://github.com), incorporating the universal GPU acceleration pipeline from [xlients112/hyprland-termux](https://github.com).
+> **Inspiration & Credits:** The architecture of this project is inspired by the *consumer-allocated AHardwareBuffer* concept from [SuperTurtleDev/anland](https://github.com/SuperTurtleDev/anland) and [lfdevs/anland-termux](https://github.com/lfdevs/anland-termux), incorporating the universal GPU acceleration pipeline from [xlients112/hyprland-termux](https://github.com/xlients112/hyprland-termux).
 
 ## 1. Architectural Philosophy & 4 Core Components
 
